@@ -44,4 +44,7 @@ PROJECT-WALMART/
 4. Execute queries in `sql_queries/walmart_analysis.sql`
 
 ---
+## Dataset Source
+
+The data used in this project comes from a Walmart sales dataset on Kaggle.
 
